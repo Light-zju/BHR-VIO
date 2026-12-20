@@ -13,7 +13,7 @@ Zhejiang University · Jiangxi Qiushi Academy of Advanced Study
 
 We propose the BHR-VIO framework—a stereo visual-inertial odometry system that integrates learning-based observation optimization, geometric motion constraints, and a historical optimization mechanism that accounts for sensor bias.
 
-The paper has been submitted to the journal *Information Fusion*.
+The paper has been submitted to the journal *Pattern Recognition*.
 
 ## Abstract
 
