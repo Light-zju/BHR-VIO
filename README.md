@@ -1,19 +1,12 @@
 <h1 align="center">BHR-VIO: Bias-Aware Historical Refinement for Visual-Inertial Odometry</h1>
 
 <p align="center">
-Mingxian Fu · Shuai Zhao · Yilan Zhou · Tengchao Huang<br>
-Zhejiang University · Jiangxi Qiushi Academy of Advanced Study
-</p>
-
-<p align="center">
 <a href="#abstract">Abstract</a> · <a href="#method-overview">Method</a> ·
 <a href="#results">Results</a> · <a href="#installation-ubuntu-2204-or-ubuntu-2204-under-wsl2">Installation</a> ·
 <a href="#input-sequences">Run</a> · <a href="#weights-and-licenses">Licenses</a>
 </p>
 
 We propose the BHR-VIO framework—a stereo visual-inertial odometry system that integrates learning-based observation optimization, geometric motion constraints, and a historical optimization mechanism that accounts for sensor bias.
-
-The paper has been submitted to the journal *Pattern Recognition*.
 
 ## Abstract
 
